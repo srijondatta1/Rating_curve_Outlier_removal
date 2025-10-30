@@ -1,0 +1,13 @@
+joblib
+matplotlib
+mplcursors
+numpy
+openpyxl
+pandas
+plotly
+scikit-learn
+scipy
+seaborn
+statsmodels
+tqdm
+xlrd
